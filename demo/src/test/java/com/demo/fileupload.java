@@ -1,11 +1,14 @@
 package com.demo;
 
-import java.util.*;
-import java.awt.*;
+import java.awt.AWTException;
+import java.awt.Robot;
+import java.awt.Toolkit;
 import java.awt.datatransfer.StringSelection;
 import java.awt.event.KeyEvent;
 
-import org.openqa.selenium.*;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
 
@@ -24,7 +27,8 @@ class fileupload{
         Thread.sleep(2000);
         dr.findElement(By.id("fileInput")).click();
         Thread.sleep(2000);
-        String path="C:\\Users\\Kaviyarasan\\Downloads\\HCL_Hackathon_Guidance_Tips.pdf";
+        // String path="C:\\Users\\Kaviyarasan\\Downloads\\HCL_Hackathon_Guidance_Tips.pdf";
+        String path="C:\\Users\\CSE LAB 1\\Downloads\\APIHub_Project_Presentation (1).pptx";
         StringSelection select=new StringSelection(path);
         Toolkit.getDefaultToolkit().getSystemClipboard().setContents(select,null);
         Robot r=new Robot();

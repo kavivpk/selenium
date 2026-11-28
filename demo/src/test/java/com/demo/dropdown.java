@@ -1,10 +1,10 @@
 package com.demo;
-import java.util.*;
+import java.util.List;
+
 import org.openqa.selenium.By;
-import org.openqa.selenium.WebElement;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
-import org.openqa.selenium.support.ui.Select;
 
 public class dropdown {
     public static void main(String[] args) throws InterruptedException {
@@ -14,10 +14,19 @@ public class dropdown {
         dr.navigate().to("https://demo.automationtesting.in/Register.html");
         Thread.sleep(10000);    
 
-        dr.findElement(By.id("msdd")).click();
-        dr.findElement(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li[8]/a")).click();
-dr.findElement(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li[13]/a")).click();
-dr.findElement(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li[20]/a")).click();
+    WebElement op=dr.findElement(By.id("msdd"));
+        op.click();
+//       dr.findElement(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li[8]/a")).click();
+// dr.findElement(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li[13]/a")).click();
+// dr.findElement(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li[20]/a")).click();
+
+List<WebElement> li=dr.findElements(By.xpath("//*[@id=\"basicBootstrapForm\"]/div[7]/div/multi-select/div[2]/ul/li/a"));
+li.get(6).click();
+li.get(8).click();
+
+
+        
+  
         
 
         // WebElement skill=dr.findElement(By.id("Skills"));

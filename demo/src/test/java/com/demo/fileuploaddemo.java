@@ -14,7 +14,8 @@ public class fileuploaddemo {
 
         // <input type="file"> element-ah kandupidichu full path sendKeys panna podhum
         WebElement uploadInput = dr.findElement(By.id("file-upload"));
-        uploadInput.sendKeys("C:\\\\Users\\\\Kaviyarasan\\\\Downloads\\\\HCL_Hackathon_Guidance_Tips.pdf");
+        // uploadInput.sendKeys("C:\\\\Users\\\\Kaviyarasan\\\\Downloads\\\\HCL_Hackathon_Guidance_Tips.pdf");
+        uploadInput.sendKeys("C:\\Users\\CSE LAB 1\\Downloads\\APIHub_Project_Presentation (1).pptx");
 
         // Submit button irundha click pannunga
         dr.findElement(By.id("file-submit")).click();
