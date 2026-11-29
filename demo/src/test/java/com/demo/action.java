@@ -43,7 +43,10 @@ public class action {
 Thread.sleep(1000);
         act.keyDown(Keys.CONTROL).sendKeys("x").keyUp(Keys.CONTROL).perform();
 
-
+        //mouse hover
+        js.executeScript("window.scrollBy(0,-500)");
+        WebElement hover=dr.findElement(By.xpath("//button[@class='dropbtn']"));
+        act.moveToElement(hover).perform();
 
     }
 }
