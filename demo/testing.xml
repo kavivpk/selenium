@@ -29,9 +29,9 @@
     </test> -->
 
 
-      <listeners>
-        <listener class-name="com.testng.listener"/>
-    </listeners>
+      <!-- <listeners>
+        <listener class-name="com.testng.iretrylisten"/>
+    </listeners> -->
 
     <test name="MyTest">
         <classes>
