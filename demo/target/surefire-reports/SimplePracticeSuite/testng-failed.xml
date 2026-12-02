@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" name="Failed suite [SimplePracticeSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.testng.listener"/>
+  </listeners>
+  <test thread-count="2" name="MyTest(failed)" verbose="0">
+    <classes>
+      <class name="com.testng.listendemo">
+        <methods>
+          <include name="logoutTest"/>
+          <include name="paymentTest"/>
+        </methods>
+      </class> <!-- com.testng.listendemo -->
+    </classes>
+  </test> <!-- MyTest(failed) -->
+</suite> <!-- Failed suite [SimplePracticeSuite] -->

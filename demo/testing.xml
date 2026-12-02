@@ -1,11 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="SimplePracticeSuite">
-    <test name="BasicTest">
+<!-- <suite parallel="method" name="SimplePracticeSuite" thread-count="2"> -->
+<suite name="SimplePracticeSuite" thread-count="2">
+
+<!--   <test name="BasicTest">
+        <groups>
+            <run>
+                <exclude name="smoke"></exclude>
+            </run>
+        </groups>
         <classes>
-            <class name="demo.testngdemo"/>
-            <class name="demo.suite"/>
+           <class name="testng.testngdemo"/>
+            <class name="testng.suite"/> 
+               <class name="com.testng.testngdemo"/>
+            <class name="com.testng.suite"/> 
+            <class name="com.testng.executioncontrol"/> 
+            <class name="com.testng.sample"/> 
+        </classes>
+    </test> -->
+
+    <!-- <test name="para">
+        <parameter name="bro" value="fire"></parameter>
+        <parameter name="url" value="https://the-internet.herokuapp.com/login"></parameter>
+        <classes>
+        <class name="com.testng.parameter"/>
+        </classes> 
+    </test> -->
+
+
+      <listeners>
+        <listener class-name="com.testng.listener"/>
+    </listeners>
+
+    <test name="MyTest">
+        <classes>
+            <class name="com.testng.listendemo"/>
         </classes>
     </test>
-</suite>
+</suite>    

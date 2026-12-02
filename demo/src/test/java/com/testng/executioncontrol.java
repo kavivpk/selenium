@@ -1,22 +1,19 @@
 package com.testng;
 
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Assert;
-import org.testng.annotations.BeforeClass;
-import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
 public class executioncontrol {
     WebDriver dr=null;
-    @BeforeClass 
-    public  void driver(){
-        dr = new ChromeDriver();
-    }
-   @BeforeMethod
-    public void lanuch(){
-        dr.get("https://www.google.com");
-    } 
+//     @BeforeClass 
+//     public  void driver(){
+//         dr = new ChromeDriver();
+//     }
+//    @BeforeMethod
+//     public void lanuch(){
+//         dr.get("https://www.google.com");
+//     } 
 
     // 1. PRIORITY: Lower number runs first (1 -> 2 -> 3)
         @Test(priority = 1, groups = {"smoke"}, timeOut = 5000)
@@ -26,7 +23,7 @@ public class executioncontrol {
     }
 
     // 2. DEPENDS ON METHODS: Runs ONLY if 'login' passes
-    @Test(priority = 2, dependsOnMethods = {"lanuch"}, groups = {"smoke", "regression"})
+    @Test(priority = 2, dependsOnMethods = {"login"}, groups = {"smoke", "regression"})
     public void searchProduct() {
         System.out.println("2. Search Product Executed (Depended on Login)");
     }
@@ -44,7 +41,9 @@ public class executioncontrol {
     }
     @Test(priority = 5, alwaysRun = true)
     public void finish() {
-        dr.quit();
+       if (dr != null) {
+            dr.quit();
+        }
         System.out.println("5. This will complete fully ");
     }
 }
