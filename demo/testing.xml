@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
+<!-- runing command   mvn test "-Dsurefire.suiteXmlFiles=testing.xml"  -->
+
+
+
 <!-- <suite parallel="method" name="SimplePracticeSuite" thread-count="2"> -->
 <suite name="SimplePracticeSuite" thread-count="2">
 

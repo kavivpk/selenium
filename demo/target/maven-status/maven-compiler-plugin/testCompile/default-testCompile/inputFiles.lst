@@ -1,33 +1,36 @@
-E:\selenium\demo\src\test\java\com\demo\action.java
-E:\selenium\demo\src\test\java\com\demo\alert.java
-E:\selenium\demo\src\test\java\com\demo\app.java
-E:\selenium\demo\src\test\java\com\demo\AppTest.java
-E:\selenium\demo\src\test\java\com\demo\auth.java
-E:\selenium\demo\src\test\java\com\demo\autosuggest.java
-E:\selenium\demo\src\test\java\com\demo\brokenlink.java
-E:\selenium\demo\src\test\java\com\demo\button.java
-E:\selenium\demo\src\test\java\com\demo\color.java
-E:\selenium\demo\src\test\java\com\demo\dropdown.java
-E:\selenium\demo\src\test\java\com\demo\fileupload.java
-E:\selenium\demo\src\test\java\com\demo\fileuploaddemo.java
-E:\selenium\demo\src\test\java\com\demo\handle.java
-E:\selenium\demo\src\test\java\com\demo\jsexe.java
-E:\selenium\demo\src\test\java\com\demo\Locator.java
-E:\selenium\demo\src\test\java\com\demo\log.java
-E:\selenium\demo\src\test\java\com\demo\login.java
-E:\selenium\demo\src\test\java\com\demo\screenshot.java
-E:\selenium\demo\src\test\java\com\demo\ssl.java
-E:\selenium\demo\src\test\java\com\demo\table.java
-E:\selenium\demo\src\test\java\com\demo\webelements.java
-E:\selenium\demo\src\test\java\com\demo\xpath.java
-E:\selenium\demo\src\test\java\com\testng\dataprovider.java
-E:\selenium\demo\src\test\java\com\testng\datasuply.java
-E:\selenium\demo\src\test\java\com\testng\executioncontrol.java
-E:\selenium\demo\src\test\java\com\testng\iretrylisten.java
-E:\selenium\demo\src\test\java\com\testng\listendemo.java
-E:\selenium\demo\src\test\java\com\testng\listener.java
-E:\selenium\demo\src\test\java\com\testng\parameter.java
-E:\selenium\demo\src\test\java\com\testng\sample.java
-E:\selenium\demo\src\test\java\com\testng\suite.java
-E:\selenium\demo\src\test\java\com\testng\testngdemo.java
-E:\selenium\demo\src\test\java\utils\ConfigReader.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\BDD\LoginSteps.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\BDD\sample.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\action.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\alert.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\app.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\AppTest.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\auth.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\autosuggest.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\brokenlink.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\button.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\color.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\dropdown.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\fileupload.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\fileuploaddemo.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\handle.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\jsexe.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\Locator.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\log.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\login.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\screenshot.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\ssl.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\table.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\webelements.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\demo\xpath.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\run\testrunner.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\dataprovider.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\datasuply.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\executioncontrol.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\iretrylisten.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\listendemo.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\listener.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\parameter.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\sample.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\suite.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\com\testng\testngdemo.java
+C:\Users\CSE LAB 1\Documents\Selenium\demo\src\test\java\utils\ConfigReader.java

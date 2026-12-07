@@ -1,4 +1,4 @@
 -------------------------------------------------------------------------------
-Test set: com.testng.sample
+Test set: com.run.testrunner
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.279 s -- in com.testng.sample
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.434 s -- in com.run.testrunner
